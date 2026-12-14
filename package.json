@@ -1,0 +1,23 @@
+{
+  "name": "dsh-workspace-audit-cli",
+  "version": "0.1.0",
+  "private": true,
+  "author": "user-miao-jy",
+  "description": "Standalone Windows x86-64 CLI: audit a DSH workspace for files no stored conversation has used, manage/delete conversations safely, and detect other workspaces. AI-generated with DeepSeek Harness (deepseek-flash), human-reviewed.",
+  "license": "MIT",
+  "bin": {
+    "dsh-audit": "src/cli.cjs"
+  },
+  "scripts": {
+    "start": "node src/cli.cjs",
+    "build": "node build.cjs"
+  },
+  "engines": {
+    "node": ">=22.15.0"
+  },
+  "devDependencies": {
+    "commander": "9.5.0",
+    "postject": "1.0.0-alpha.6",
+    "rcedit": "5.0.2"
+  }
+}
