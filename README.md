@@ -3,6 +3,9 @@
 > **作者**：user-miao-jy　·　**制作工具**：DeepSeek Harness（`deepseek-flash`）　·　**AI 生成，人工审阅**
 >
 > 程序每次启动的第一行都会打印这句声明；exe 的 Windows 文件属性（详细信息）里也写入了作者、产品名、版权与 AI 生成说明。
+>
+> 仓库：<https://github.com/user-miao-jy/dsh-workspace-audit-cli>  
+> 下载：<https://github.com/user-miao-jy/dsh-workspace-audit-cli/releases/tag/v0.1.0>（`dsh-audit.exe`）
 
 一个独立的 Windows x86-64 命令行程序（不是 DSH 插件，不需要 DSH 运行）：
 
